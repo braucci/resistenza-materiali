@@ -1,0 +1,11 @@
+{
+  "name": "resistenza-materiali",
+  "version": "1.0.0",
+  "description": "Webapp didattica in three.js sulla resistenza dei materiali per le costruzioni aeronautiche",
+  "author": "Biagio Raucci",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://braucci.github.io/resistenza-materiali/",
+  "repository": { "type": "git", "url": "https://github.com/braucci/resistenza-materiali.git" },
+  "private": true
+}
