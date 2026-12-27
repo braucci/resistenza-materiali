@@ -35,17 +35,17 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-o
 
 <style>
 header{display:flex;align-items:center;gap:16px;padding:8px 16px;border-bottom:1px solid var(--line);background:#0b141d}
-header h1{font:700 13px/1.1 var(--disp);letter-spacing:.14em;text-transform:uppercase;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header h1{font:700 13px/1.1 var(--disp);letter-spacing:.14em;text-transform:uppercase;margin:0;flex:none;white-space:nowrap}
 header h1 small{display:block;font:500 10px var(--mono);letter-spacing:.06em;color:var(--mute);margin-top:3px;text-transform:none}
-#legend{display:flex;flex-wrap:wrap;gap:3px 12px;font:500 11px var(--body);color:var(--mute);max-width:520px;justify-content:flex-end}
+#legend{display:flex;flex-wrap:wrap;gap:3px 12px;font:500 11px var(--body);color:var(--mute);flex:1;min-width:0;justify-content:flex-end}
 #legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;background:var(--c)}
 .seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:none}
 .seg button{padding:8px 12px;font:600 12px var(--body);color:var(--mute)}
 .seg button[aria-pressed="true"]{background:var(--cyan);color:#04121c}
-@media (max-width:1000px){#legend{display:none}}
+@media (max-width:1380px){header h1 small span{display:none}} @media (max-width:1000px){#legend{display:none} header h1{flex:1}}
 </style>
 <header>
-  <h1>Resistenza dei materiali<small>Progettazione e costruzioni aeronautiche · capitolo 2 · prof. ing. Biagio Raucci</small></h1>
+  <h1>Resistenza dei materiali<small><span>Progettazione e costruzioni aeronautiche · capitolo 2 · </span>prof. ing. Biagio Raucci</small></h1>
   <div id="legend"><span style="--c:var(--f)">forze e coppie</span><span style="--c:#ff5236">trazione</span><span style="--c:var(--com)">compressione</span><span style="--c:var(--t)">τ, flusso q</span><span style="--c:var(--a)">area che resiste</span><span style="--c:var(--l)">lunghezze</span><span style="--c:var(--d)">deformazioni</span></div>
   <div class="seg" role="group" aria-label="Livello">
     <button id="lvl0" aria-pressed="true">Concetti di base</button>
@@ -123,7 +123,7 @@ header h1 small{display:block;font:500 10px var(--mono);letter-spacing:.06em;col
 @media (min-width:1500px){ #fx{max-width:860px} .lb{font-size:19px} .lb.s{font-size:25px} .lb.n{font-size:17px} #fs{font-size:21px} #cap{font-size:20px;max-width:1160px} #cap b{font-size:16px} .gz{font-size:19px} .gz output{font-size:16px} #plot{width:min(38%,640px)} }
 /* Telefono in verticale: il grafico scende sotto il 3D. */
 @media (max-width:720px){
-  header{padding:7px 12px} header h1{font-size:11px} header h1 small,#ttl{display:none} .seg button{padding:7px 9px;font-size:11.5px}
+  header{padding:7px 12px} header{gap:10px} header h1{font-size:10px;letter-spacing:.08em;white-space:normal;min-width:0} header h1 small{font-size:9px;letter-spacing:0;white-space:nowrap} #ttl{display:none} .seg button{padding:7px 9px;font-size:11.5px}
   #topics{padding:6px 12px} .lb{font-size:12.5px;padding:3px 7px} .lb.s{font-size:16px} .lb.n{font-size:11.5px}
   #hud{left:10px;right:10px;top:7px;gap:5px} #ref{font-size:10px} #views{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none} #views button{flex:none}
   #fx{max-width:100%;padding:7px 11px 8px} #fs{font-size:12.5px;margin-top:5px;overflow:hidden} .gz{gap:7px;margin-top:6px;font-size:12px;grid-template-columns:auto minmax(80px,1fr) auto} .gz .bar{height:9px} .gz output{font-size:10.5px}
